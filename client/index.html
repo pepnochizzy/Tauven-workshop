@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauven spell add</title>
+    <script type="module" src="src/app.js" defer></script>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <h1>Insert spell info for database</h1>
+    <form id="spell-form">
+      <label for="spellname">Name: </label>
+      <input type="text" name="spellname" required />
+
+      <label for="level">Level: </label>
+      <input
+        type="number"
+        name="level"
+        required
+        placeholder="If cantrip use 0"
+        min="0"
+        max="10"
+      />
+
+      <label for="school">School: </label>
+      <input type="text" name="school" required />
+
+      <label for="tag">Tag: </label>
+      <input type="text" name="tag" required />
+
+      <label for="castTime">Casting Time: </label>
+      <input type="text" name="castTime" required />
+
+      <label for="range">Range: </label>
+      <input
+        type="text"
+        name="range"
+        required
+        placeholder="Write as written in 5etools"
+      />
+
+      <label for="components">Components: </label>
+      <input type="text" name="components" required />
+
+      <label for="duration">Duration: </label>
+      <input type="text" name="duration" required />
+
+      <label for="description">Description: </label>
+      <input type="text" name="description" required />
+
+      <label for="classes">Classes: </label>
+      <input type="text" name="classes" required />
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
